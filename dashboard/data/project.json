@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:38:05+00:00",
+  "generatedAt": "2026-11-30T19:22:34+00:00",
   "repository": {
     "trackedFiles": 41,
     "umlAssets": 0
@@ -7,6 +7,12 @@
   "activity": {
     "commitsLast7Days": 6,
     "recentCommits": [
+      {
+        "hash": "1b8d4a0",
+        "message": "chore: refresh engineering dashboard data",
+        "date": "Nov 29, 2026",
+        "timestamp": "2026-11-29T15:38:05Z"
+      },
       {
         "hash": "f07a5ef",
         "message": "chore: refresh engineering dashboard data",
@@ -30,12 +36,6 @@
         "message": "chore: refresh engineering dashboard data",
         "date": "Nov 25, 2026",
         "timestamp": "2026-11-25T17:18:26Z"
-      },
-      {
-        "hash": "e38544e",
-        "message": "chore: refresh engineering dashboard data",
-        "date": "Nov 24, 2026",
-        "timestamp": "2026-11-24T17:51:31Z"
       }
     ]
   }
